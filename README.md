@@ -8,7 +8,7 @@
 
 > `root@taliuli10:~# ./scan_technologies.sh --verbose`
 
-As barras mostram as seis principais linguagens por volume de código nos repositórios públicos, conforme o GitHub Linguist em 25 de novembro de 2026.
+As barras mostram as seis principais linguagens por volume de código nos repositórios públicos, conforme o GitHub Linguist em 30 de novembro de 2026.
 
 <table>
   <tr>
@@ -43,6 +43,7 @@ As barras mostram as seis principais linguagens por volume de código nos reposi
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt="C#" />
   <img src="assets/t-sql.svg" alt="T-SQL" />
+  <img src="https://img.shields.io/badge/SQL-3B6989?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=black" alt="Java" />
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&amp;logo=c&amp;logoColor=black" alt="C" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5" />
@@ -54,15 +55,15 @@ As barras mostram as seis principais linguagens por volume de código nos reposi
 
 > `root@taliuli10:~# ./projects.sh --all`
 
-| Projeto | O que você encontra |
-| :--- | :--- |
-| [Finanças pessoais no Excel Online](https://github.com/taliuli10/financas-pessoais-power-bi) | Planilha com registro de movimentações, painel de despesas e acompanhamento da reserva. A demonstração usa dados fictícios. |
-| [DevOps Tools](https://github.com/taliuli10/DevOps-Tools) | Atividades práticas de DevOps com JavaScript e Docker. |
-| [TaskManager](https://github.com/taliuli10/taskmanager) | Projeto de aula sobre conclusão de tarefas e definição de prioridades. |
-| [Projetos em C#](https://github.com/taliuli10/Projetos-C-) | Projetos pessoais em C#, incluindo um ERP. |
-| [Calculadora em C#](https://github.com/taliuli10/Calculadora-em-C-) | Exercício de calculadora disponibilizado em arquivo compactado. |
-| [Banco de Dados II](https://github.com/taliuli10/BD2) | Trabalhos da disciplina de Banco de Dados II da UVV. |
-| [Programação Orientada a Objetos](https://github.com/taliuli10/POO) | Atividades de POO disponibilizadas em arquivos compactados. |
+| Projeto | O que você encontra | Linguagens |
+| :--- | :--- | :--- |
+| [Finanças pessoais no Excel Online](https://github.com/taliuli10/financas-pessoais-power-bi) | Planilha com registro de movimentações, painel de despesas e acompanhamento da reserva. A demonstração usa dados fictícios. | `TypeScript` |
+| [DevOps Tools](https://github.com/taliuli10/DevOps-Tools) | Atividades práticas de DevOps com JavaScript e Docker. | `JavaScript` |
+| [TaskManager](https://github.com/taliuli10/taskmanager) | Projeto de aula sobre conclusão de tarefas e definição de prioridades. | — |
+| [Projetos em C#](https://github.com/taliuli10/Projetos-C-) | Projetos pessoais em C#, incluindo um ERP. | `C#` e `T-SQL` |
+| [Calculadora em C#](https://github.com/taliuli10/Calculadora-em-C-) | Exercício de calculadora disponibilizado em arquivo compactado. | `C#` |
+| [Banco de Dados II](https://github.com/taliuli10/BD2) | Trabalhos da disciplina de Banco de Dados II da UVV. | `SQL` |
+| [Programação Orientada a Objetos](https://github.com/taliuli10/POO) | Atividades de POO disponibilizadas em arquivos compactados. | `Java` |
 
 [Ver todos os repositórios públicos](https://github.com/taliuli10?tab=repositories)
 
