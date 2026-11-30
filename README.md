@@ -49,6 +49,8 @@ As barras mostram as seis principais linguagens por volume de código nos reposi
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&amp;logo=css&amp;logoColor=white" alt="CSS" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo_SDK_54-141A33?style=for-the-badge&amp;logo=expo&amp;logoColor=white" alt="Expo SDK 54" />
 </p>
 
 ## 📂 Projetos em destaque
